@@ -1,1 +1,1 @@
-# Task-2_Dual_port_RAM
+# Assignment 3_Read_write_RAM
